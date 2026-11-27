@@ -1,7 +1,6 @@
 1512427/
 venv/
 anaconda/
-processed_dataset/
 baseline_brain_tumor_cnn.h5
 fnsd.pdf
 

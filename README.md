@@ -6,6 +6,27 @@
 
 This project provides an end-to-end machine-learning workflow for brain MRI image classification:
 
+```mermaid
+flowchart TD
+    A["Download raw brain MRI dataset<br/>MAT files"] --> B["Extract files into<br/>1512427/ folders"]
+    B --> C["Run convert_mat_to_png.py"]
+    C --> D["processed_dataset/<br/>glioma | meningioma | pituitary"]
+    D --> E{"Choose workflow"}
+
+    E -->|"Train ensemble"| F["Run train_ensemble.py<br/>or train_ensemble_gpu.py"]
+    F --> G["Five trained model files<br/>ensemble_model_1.h5 ... ensemble_model_5.h5"]
+    G --> H["Run predict_ensemble.py"]
+    H --> I["Validation accuracy<br/>classification report<br/>confusion matrix"]
+
+    G --> J["Provide a new MRI image"]
+    E -->|"Use existing model"| J
+    J --> K["Run detect_tumor_type_and_stage.py"]
+    K --> L["Preprocess image<br/>224 × 224 grayscale"]
+    L --> M["Predict tumor class<br/>and confidence"]
+    M --> N["Create heatmap and<br/>heuristic stage estimate"]
+    N --> O["Save visual result in<br/>detection_results/"]
+```
+
 ```text
 Raw MRI dataset (.mat files)
         |

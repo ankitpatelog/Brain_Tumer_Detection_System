@@ -1,3 +1,19 @@
+```
+
+Convert the files:
+
+```powershell
+.\anaconda\python.exe convert_mat_to_png.py
+```
+
+The expected result is:
+
+```text
+processed_dataset/
+  glioma/
+  meningioma/
+  pituitary/
+```
 
 Each class directory must contain PNG images before training is started.
 

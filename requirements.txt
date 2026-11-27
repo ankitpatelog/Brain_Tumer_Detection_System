@@ -1,9 +1,9 @@
 tensorflow>=2.10.0
-opencv-python
-numpy
-matplotlib
-h5py
-tf-keras-vis
-scikit-learn
-seaborn
-pillow
+opencv-python      # MRI image loading, resizing, and preprocessing
+numpy              # array math for images, labels, and metrics
+matplotlib         # research figure plots
+h5py               # read and write Keras .h5 model files
+tf-keras-vis       # Grad-CAM and saliency visualizations
+scikit-learn       # classification metrics and data splits
+seaborn            # confusion-matrix and statistical heatmaps
+pillow             # image open/save used by Keras generators

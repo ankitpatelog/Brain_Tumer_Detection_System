@@ -325,6 +325,7 @@ else:
                 dpi=300, bbox_inches='tight')
     print("[SUCCESS] Figure 8 saved (simplified version)!")
 
+# Confirm figures 5, 6, and 8 were written and print the output folder
 print("\n" + "=" * 70)
 print("[SUCCESS] All missing figures (5, 6, 8) generated successfully!")
 print(f"[INFO] Figures saved in: {FIGURES_DIR}")

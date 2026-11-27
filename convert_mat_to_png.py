@@ -3,8 +3,10 @@ import h5py
 import numpy as np
 import cv2
 
+# Project root (folder that contains this script)
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
+# Figshare brain-tumor .mat archives, split by image index ranges
 DATA_FOLDERS = [
     "brainTumorDataPublic_1-766",
     "brainTumorDataPublic_767-1532",
@@ -12,9 +14,10 @@ DATA_FOLDERS = [
     "brainTumorDataPublic_2299-3064"
 ]
 
-INPUT_BASE = os.path.join(BASE_DIR, "1512427")
-OUTPUT_BASE = os.path.join(BASE_DIR, "processed_dataset")
+INPUT_BASE = os.path.join(BASE_DIR, "1512427")          # downloaded .mat source
+OUTPUT_BASE = os.path.join(BASE_DIR, "processed_dataset")  # PNG output by class
 
+# cjdata label integers from the dataset
 label_map = {
     1: "meningioma",
     2: "glioma",
